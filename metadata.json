@@ -1,0 +1,6 @@
+{
+  "name": "File to Excel",
+  "description": "Convert any CSV, JSON, TXT, PDF, or image file into a polished Excel spreadsheet using smart local parsing and Gemini AI table extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
